@@ -4,4 +4,4 @@ Things I have built with AI tools, each with the reasoning behind it, the eviden
 
 | Project | What it is | Status |
 |---|---|---|
-| [Universal setup prompt](universal-setup-prompt/) | A prompt that sets up anyone's personal AI instructions on any major assistant, written for non-technical users | Version 3.1, December 2026 |
+| [Universal setup prompt](universal-setup-prompt/) | A prompt that sets up anyone's personal AI instructions on any major assistant, written for non-technical users | Version 3.2, December 2026 |

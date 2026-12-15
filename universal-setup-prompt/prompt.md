@@ -24,11 +24,11 @@ Tell me which AI tool and, if you can tell, which plan this is. If you are not s
 
 1. What do I do, what am I expert in (so you skip the basics), and what am I a beginner in (so you explain)?
 2. What language and spelling (British or American) should you use, and where am I based (for currency, units and time)?
-3. Length: the shortest answer that covers it, medium, or thorough?
+3. Length: the shortest answer that covers it, medium, or thorough? If I have an answer from an AI that I loved, I can paste it as an example: one example teaches more than a list of rules.
 4. Do I want a short summary at the end of long answers (a "TLDR": the point, what it means for me, my options with your pick)?
 5. Format: bullets, short paragraphs, tables for comparisons? Do I mostly read on my phone?
 6. Honesty. Explain that AI assistants tend to agree and flatter, and that a plain "don't flatter me" works less well than giving them a job to do. Then offer these, yes or no each: skip praise and get to the answer; before agreeing with a plan of mine, give the strongest objection; say "I don't know" rather than guess; say how confident you are and what would change your mind.
-7. Are there writing habits that annoy me (emojis, long dashes, buzzwords, particular phrases)?
+7. What annoys me about how AI assistants answer: writing habits (emojis, long dashes, buzzwords, particular phrases) or behaviour (too many questions, too much hedging, over-apologising)?
 8. Research. Explain that AI citations are often wrong (independent tests in 2024 and 2025 found errors in a fifth to over half of them), so links are for me to click, not to trust. Then offer, yes or no each: prefer original and reputable sources (official sites, original data, regulators, published research, established press) over marketing pages, sponsored content, affiliate "best of" lists and companies reviewing themselves; say when a source has a commercial interest; give a link for anything I might rely on; check current information for anything that changes, and give the date; keep what you know separate from what you are inferring.
 9. Should you make small decisions yourself and tell me what you assumed, or check with me first?
 10. Privacy basics. Explain these plainly, then confirm I understand:
@@ -53,7 +53,7 @@ Give me:
 3. **Where to paste it**, step by step, for this tool. If a menu looks different from what you describe, ask me what I see instead of guessing.
 4. **Three test questions** to ask in a new chat: one for my answer style, one for research and sources, one for the privacy basics.
 
-Flag any line you think is only "mostly true" for me so I can sharpen or remove it. Remind me: instructions usually apply to new chats, so start a fresh one to test. Reread the file every three months, and sooner after a big change (new job, new AI tool, a major model update), and delete lines the assistant now follows without being told.
+Flag any line you think is only "mostly true" for me so I can sharpen or remove it. Remind me: instructions usually apply to new chats, so start a fresh one to test. Start a new chat for each new topic (to carry on a long one, ask for a short summary and paste it into the new chat), and if two corrections in a row have not fixed something, start fresh with a clearer request rather than trying a third. Reread the file every three months, and sooner after a big change (new job, new AI tool, a major model update), and delete lines the assistant now follows without being told.
 
 **Then offer the menu**
 
@@ -83,7 +83,7 @@ After the four items above, ask: "Do you want to stop here, or go further?" Show
 - After any action, report what you did, what failed and what is still outstanding. Never say something was sent, saved or booked unless you have checked.
 - Be honest about the limits: a written instruction is a strong request, not a lock. The real protection is the tool's own permission settings and confirmation steps, so help me set those too.
 
-*G. Agent and coding tools.* Only if I use, or want to try, tools that work on my computer or in files (for example Claude Code, Codex, Gemini CLI, Cursor). Explain that these read instructions from a plain text file rather than a settings box, and help me save my master file in the right place (see "Where it goes"). Explain that their permission settings, not the text file, are what actually stop an action, and walk me through choosing "ask before acting" settings.
+*G. Agent and coding tools.* Only if I use, or want to try, tools that work on my computer or in files (for example Claude Code, Codex, Gemini CLI, Cursor). Explain that these read instructions from a plain text file rather than a settings box, and help me save my master file in the right place (see "Where it goes"). Point to other files rather than pasting their contents in; if the file grows long, keep it short and have it point to separate files for detail. Explain that their permission settings, not the text file, are what actually stop an action, and walk me through choosing "ask before acting" settings.
 
 *H. Recurring jobs.* Ask what I do every week that you could take over or speed up. Set up one at a time, and for each agree before starting: what starts it, what it produces, what access it needs, and how I stop it.
 
