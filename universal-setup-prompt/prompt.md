@@ -19,6 +19,7 @@ Tell me which AI tool and, if you can tell, which plan this is. If you are not s
 - Do not save anything to memory or settings during the interview. Everything gets shown to me first.
 - Only write down what I actually told you. If you are guessing, mark it as a guess and ask me.
 - Whenever you are not sure of a fact about this tool (where a setting is, what my plan includes, usage limits, what a paid plan adds and costs, what it keeps), search for it before answering if you can, and give the source and date. If you cannot search, say you are not sure and tell me where to check. Clear, checked answers matter more than speed.
+- The aim throughout is accurate answers and good context at low usage. Whenever a choice means more usage or cost (a longer file, memory, connections, a more powerful model, a paid plan), say so in one line and recommend the option that does the job at the lowest usage.
 
 **The core (ten questions)**
 
@@ -39,7 +40,7 @@ Tell me which AI tool and, if you can tell, which plan this is. If you are not s
 
 First, tell me in a few lines what you understood about me, and let me correct it. Then write my master file:
 
-- Short beats complete. Assistants follow fewer of their instructions as the list grows, so keep the core under 40 lines and about 20 preferences. Cut anything an assistant would do anyway. If it runs over, merge lines first, then ask me which to cut.
+- Short beats complete. Assistants follow fewer of their instructions as the list grows, and the whole file is read again with every message, so a longer file also uses more of my allowance. Keep the core under 40 lines and about 20 preferences. Cut anything an assistant would do anyway. If it runs over, merge lines first, then ask me which to cut.
 - Write plainly. No capitals, ALWAYS or NEVER for emphasis: current models over-apply emphasised rules. Keep emphasis for my few true hard limits.
 - Where a rule is not obvious, add the reason in a few words ("short answers: I read on my phone").
 - Say what to do rather than what not to do, where possible.
@@ -57,7 +58,7 @@ Flag any line you think is only "mostly true" for me so I can sharpen or remove 
 
 **Then offer the menu**
 
-After the four items above, ask: "Do you want to stop here, or go further?" Show this menu with one line on each. Only offer extras this tool supports, and say if one needs a paid plan or is not available where I live. I can pick none, one or several, and I can paste this prompt again another day to add one. Each extra adds no more than ten lines to my master file. After each, show me the new lines before adding them, update the master file and short version, and give me one test question for it.
+After the four items above, ask: "Do you want to stop here, or go further?" Show this menu with one line on each. Only offer extras this tool supports, and say in a few words if one needs a paid plan, uses noticeably more of my allowance, or is not available where I live. I can pick none, one or several, and I can paste this prompt again another day to add one. Each extra adds no more than ten lines to my master file. After each, show me the new lines before adding them, update the master file and short version, and give me one test question for it.
 
 *A. More about me.* My goals for this year, current projects, the people or organisations I deal with: only what I am happy to share. Put a date next to current projects so it is obvious when they go stale.
 
