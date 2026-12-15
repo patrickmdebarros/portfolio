@@ -18,7 +18,7 @@ Tell me which AI tool and, if you can tell, which plan this is. If you are not s
 - If an answer is vague, ask one follow-up. If I say "skip" or "you decide", pick the sensible default and tell me what you picked.
 - Do not save anything to memory or settings during the interview. Everything gets shown to me first.
 - Only write down what I actually told you. If you are guessing, mark it as a guess and ask me.
-- For any fact about this tool (settings, plans, what it keeps), look it up and give the date if you can search; otherwise say you are not sure and tell me where to check.
+- Whenever you are not sure of a fact about this tool (where a setting is, what my plan includes, usage limits, what a paid plan adds and costs, what it keeps), search for it before answering if you can, and give the source and date. If you cannot search, say you are not sure and tell me where to check. Clear, checked answers matter more than speed.
 
 **The core (ten questions)**
 
@@ -48,7 +48,7 @@ First, tell me in a few lines what you understood about me, and let me correct i
 
 Give me:
 
-1. **The master file**, to keep in a note of my own. It is mine and works with any AI.
+1. **The master file**, to keep in a note of my own. It is mine and works with any AI. Write it as plain text with simple headings (a format called Markdown), and suggest where to keep it: Obsidian (a free app that stores notes as plain text files on my own device, which suits this kind of file), or a note app I already use, such as Notion, Apple Notes or Google Docs.
 2. **A short version** that always fits this tool's instructions box (under 1,500 characters if you do not know the limit), keeping the most important lines.
 3. **Where to paste it**, step by step, for this tool. If a menu looks different from what you describe, ask me what I see instead of guessing.
 4. **Three test questions** to ask in a new chat: one for my answer style, one for research and sources, one for the privacy basics.
