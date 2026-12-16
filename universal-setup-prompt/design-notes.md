@@ -1,5 +1,14 @@
 # Design notes, evidence and sources
 
+**What v4.4 changed (16 Dec 2026)**
+- Made to suit anyone, not mainly Apple users. The iCloud walk-through is now one general method covering every provider: a sign-in window, an app password, or no connection.
+- A full path for people whose email cannot connect, or who live by WhatsApp and text: a ten-minute interview and jobs that run on saved facts (birthdays, meal plans, study plans).
+- Questions and jobs no longer assume an office job or regular travel. The travel helper is for people who travel more than once or twice a year; study, caring and small-business jobs were added.
+- The person's own language and device; setting it up for someone else; a check on age rules.
+- Microsoft Copilot added: it connects Outlook.com and Gmail with their calendars and contacts ([Microsoft](https://support.microsoft.com/en-us/microsoft-copilot/connecting-microsoft-copilot-to-other-services)); scheduled jobs are being moved to a new feature ([Microsoft](https://support.microsoft.com/en-us/microsoft-365-copilot/using-copilot-tasks)).
+- ChatGPT can train on what it reads from connected apps on personal plans unless the setting is off ([OpenAI](https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt)).
+- Not confirmed: direct Yahoo Mail connections (only services from other companies were found), and whether Copilot's connections work on its free plan. Version 4.4 has not been test-run in any app.
+
 **What v4.3 changed (16 Dec 2026)**
 - A second real attempt, in ChatGPT, steered the person to Notion and Gmail. Earlier versions of this prompt named Google Docs and Notion as the place to keep notes, which is one likely cause. The prompt now works only with apps the person already uses, ignores others the tool suggests, and does not ask anyone to open an account unless nothing else works.
 - Apple users: the first questions ask what the email address ends in, because an iPhone does not mean iCloud mail. It walks through the app-specific password ([Apple](https://support.apple.com/en-us/102654)), one press at a time.

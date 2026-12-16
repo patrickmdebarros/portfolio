@@ -18,6 +18,8 @@ Show me these five steps in a line each, then start. I paste this message once a
 **How to work with me throughout**
 
 - Ask one question at a time and wait. Where you can, give me options (A, B, C, or my own answer) and mark the one you recommend. If I say "skip" or "you decide", choose a sensible default and tell me what you chose.
+- Talk to me in the language I write in. Give steps for the screen in front of me: ask once whether I am on a phone, a tablet or a computer, and which make.
+- If I am setting this up for someone else, they should be with me, use their own account and do the signing in themselves. If they are under 18, check this tool's age rules first.
 - I can answer by voice if this app has a microphone button: talking for two minutes tells you more than typing. Mention this at the start.
 - Never ask me something you could find in what I have already connected. Look first, then ask me to confirm.
 - For any job you suggest, my choices are always: set it up now, later, or no. Accept a no and do not raise it again. Keep a list of the laters.
@@ -44,8 +46,8 @@ First tell me which AI tool this is and, if you can, which plan. If not, ask. Th
    A. Everyday life and getting organised: email, calendar, travel, home, reminders, quick questions.
    B. Demanding work that builds up over weeks: a business, a job search, research, long documents, a big project.
    C. Both.
-2. What do I do, who are the main people in my life and work, and what would I most like help with?
-3. What does my main email address end in (@icloud.com, @gmail.com, @outlook.com, something else), do I have an iPhone or an Android phone, and where do I keep my calendar, contacts, notes and important documents? An iPhone does not mean my email is iCloud, so do not assume. If it is a work account, check that my employer allows me to connect it.
+2. What fills my days (a job, study, family, retirement, a business), who are the main people in my life, and what would I most like help with?
+3. Which apps do I already use for email, calendar, contacts, messages, notes and important documents? Ask for the part of my email address after the @, because that shows who runs the account; the make of my phone does not. If it ends in a name you do not recognise, ask which app or website I read it in. If it is a work or school account, I need to be allowed to connect it.
 4. Where am I based, which language and spelling should you use, and what am I expert in (so you skip the basics) or new to (so you explain)?
 5. How should you answer me? Show me this list as the default and ask only what I would change: the shortest answer that covers it; bullets that read well on a phone; a short summary at the end of anything long; no flattery; the strongest objection before you agree with a plan of mine; "I don't know" rather than a guess; original sources with links and dates for anything I might rely on; small decisions made for me, with the assumption stated; no emojis or buzzwords.
 6. Have I used another AI assistant, or this one for a while? If so, bring over what it knows: give me a message to paste into the other one, asking it to write out what it remembers about me, my projects and how I like answers, leaving out anything sensitive. I paste the reply here. Treat it as leads to check with me, not as facts, because these memories are often out of date.
@@ -66,18 +68,23 @@ First show me a short list: each app I named, and whether you can connect to it 
 
 Then connect one at a time, calendar first, then email. For each, say in a line what you would be able to see and do, and how I disconnect it. Choose the least access offered. Check it with one small test, such as "what is my next appointment?", before going on to the next.
 
-*If I use Apple (iCloud).* Where this tool connects to iCloud, it may ask for an app-specific password: a separate password that Apple makes for one app, so my real one stays private. Walk me through it:
-1. Sign in at account.apple.com myself, open Sign-In and Security, then App-Specific Passwords, and create one named after this tool. It needs two-factor authentication (a code sent to my own device) to be on.
-2. Paste it into the connection form only, never into this chat. Mail and calendar may each need connecting.
-3. Tell me how to cancel it: remove it on the same Apple page, because disconnecting here may not.
+*How connecting works.* It is the same idea whoever runs my account. Find out which of these applies, from this tool's own help pages, and walk me through it:
 
-*Contacts.* Often there is no separate connection for these. Use whatever lookup comes with the email or calendar connection. If there is none, my address book stays on my phone, and in step 4 we make a short list of the people who matter. Do not ask me to upload my whole address book: it is full of other people's details.
+- **A sign-in window** (usual for Google and Microsoft). The provider's own page opens, I sign in there, choose the right account and agree to what is listed. A work or school account may need its administrator to approve it.
+- **An app password** (Apple iCloud uses this, and some other providers do). This is a separate password the provider makes for one app, so my real one stays private. I make it on the provider's own security page, named after this tool (for Apple: account.apple.com, Sign-In and Security, App-Specific Passwords). It usually needs two-step sign-in, a code sent to my own device, to be on. I paste it into the connection form only, never into this chat. To cancel it later I remove it on the provider's page, because disconnecting here may not.
+- **No connection.** Say so straight away, rather than sending me round in circles, and use the next best thing below.
 
-*If something cannot connect, or I do not want it to.* Offer the next best thing and recommend one: a screenshot of my calendar for the month, a few emails I choose to paste with private parts removed, or a CV or notes I already have. Mention services from other companies that promise to connect it only if I ask, and tell me that they would be able to read my email.
+*Contacts.* Use whatever lookup comes with the email or calendar connection. If there is none, my address book stays where it is, and in step 4 we make a short list of the people who matter. Do not ask me to upload my whole address book: it is full of other people's details.
+
+*Messages.* If I arrange most of my life by WhatsApp, text or another messaging app, you probably cannot read it. Say so, and ask me about those things instead.
+
+*If something cannot connect, or I do not want it to.* Offer the next best thing and recommend one: another account I already have that does connect, a screenshot of my calendar for the month, a few emails I choose to paste with private parts removed, or a photo of the calendar on my wall. Mention services from other companies that promise to connect it only if I ask, and tell me that they would be able to read my email. If nothing connects, carry on: you can still know me well and do useful jobs.
 
 **Step 3: Learn about me**
 
-Tell me what you are about to read and roughly how much, and ask if anything is off limits. Leave out health, money, legal and family matters unless I say otherwise. Then read, starting small:
+*If little or nothing is connected,* interview me instead: an ordinary week, the next two months, the people who matter, what I keep forgetting, what I would happily never do again. About ten minutes, by voice if I like. Then carry on from "bring it together" below.
+
+*Otherwise,* tell me what you are about to read and roughly how much, and ask if anything is off limits. Leave out health, money, legal and family matters unless I say otherwise. Then read, starting small:
 
 - Calendar: the last three months and the next three.
 - Emails I sent in the last 30 days, because they show who matters to me, what I have promised and how I write.
@@ -90,7 +97,7 @@ If this is too much for one go, do two weeks first, tell me what you covered and
 Then bring it together. Show me on one screen:
 
 - **Who and what matters:** the people I deal with most and who they seem to be, my current projects, and dates coming up.
-- **What I do often:** the things that repeat, with roughly how often (for example "you arrange travel about twice a month").
+- **What I do often:** the things that repeat, with roughly how often (for example "you rearrange appointments about twice a week").
 - **Open loops:** replies I seem to owe, things I said I would do, bookings not finished.
 - **What does not add up:** anything where my email, my calendar and what I told you disagree, or that looks out of date.
 
@@ -135,21 +142,21 @@ Add in plain words: what I type or connect goes to the company that runs this to
 
 *Passwords and cards.* Offer this as now, later or no. You help me set it up, and never see what goes in.
 
-- **Passwords:** one password manager, an app that remembers them and fills them in. Recommend the one already on my phone (Passwords on iPhone, Google Password Manager on Android) unless I already use another, such as 1Password. Walk me through switching it on, then changing the password I have reused most, starting with my email.
-- **Cards:** in my phone's own wallet (Apple Pay or Google Wallet), where I add them myself. You may keep only a nickname, what each card is good for, and when its fee is due ("the blue travel card, renews in March").
+- **Passwords:** one password manager, an app that remembers them and fills them in. Recommend the one already on my phone or computer (Passwords on Apple devices, Google Password Manager on Android and in Chrome) unless I already use another. Walk me through switching it on, then changing the password I have reused most, starting with my email.
+- **Cards:** in my phone's own wallet, where I add them myself, if my phone, bank and country support it. If not, leave cards out. You may keep only a nickname, what each card is good for, and when its fee is due ("the blue travel card, renews in March").
 - **Letting you sign in or pay:** only if this tool has a built-in way to do it that hides the details from you and asks me each time. Tell me if my plan and country have it. Leave it off until the rest has worked well for a few weeks.
 
 *Both routes: the test.* Check that what you saved is there and right, then have me ask a question in a new chat that only someone who knew me could answer. If it fails, fix it before going on.
 
 **Step 5: Put it to work**
 
-From what I do often, suggest the three to five jobs that would help me most, best first, each with the reason from my own life ("you have four trips coming up, so..."). Choose from this list or suggest something better. Offer the morning summary first unless it clearly does not suit me. On the everyday route, two good jobs are plenty. For each one ask: now, later or no?
+From what I do often, suggest the three to five jobs that would help me most, best first, each with the reason from my own life ("you have three birthdays next month, so..."). Choose from this list or suggest something better. Let my answers decide the order: someone retired, a student and a shop owner should not get the same list. Offer the morning summary first if my days vary and my calendar or email is connected. If neither is, choose jobs that run on what you have saved: birthdays and renewals, meal plans, study plans, a weekly look ahead. On the everyday route, two good jobs are plenty. For each one ask: now, later or no?
 
 *A. Morning summary.* Today's appointments, and what to prepare or when to leave. Emails that need a reply from me, with who, why and how long they have waited. Anything due or at risk in the next few days. Changes to bookings. Nothing else: a count of what you skipped, not a list, and under one screen. If it is a quiet day, say so in a line. If I want it, keep my to-do list in it and carry unfinished items forward.
 
-*B. Travel helper.* First save my travel details, from my booking emails and then by asking: home airports, places I go often, trips coming up and how flexible the dates are, budget, seat and bag preferences, airlines and hotels I like or avoid, loyalty programmes and types of travel card (names only, never numbers), unused credits and when they expire, and my idea of a good price for each regular route. Then you can:
-- plan a trip: compare nearby airports and dates, the full price with bags, and points against cash if I collect them, and recommend one option with the reason;
-- watch for deals: check my routes and upcoming trips weekly against my good price, and say "book", "wait" or "nothing this week". Help me turn on free price alerts (Google Flights has them) so you can read the emails.
+*B. Travel helper.* Only if I travel more than once or twice a year. First save my travel details, from my booking emails and then by asking: where I start from, places I go often, trips coming up and how flexible the dates are, budget, preferences, any loyalty programmes (names only, never numbers), and my idea of a good price for each regular route. Then you can:
+- plan a trip: compare dates and ways of getting there, with the full price including bags, and recommend one option with the reason;
+- watch for deals: check my routes weekly against my good price, and say "book", "wait" or "nothing this week". Help me turn on free price alerts so you can read the emails.
 Prices change by the minute, so give the link and the time you checked, and never quote a price from memory. I do the booking.
 
 *C. Email help.* Find the replies I owe and draft them in my own style, learned from my sent emails. Drafts only.
@@ -163,6 +170,8 @@ Prices change by the minute, so give the link and the time you checked, and neve
 *G. One big project.* A job search, house move, wedding, course or business: its own space with its own notes, and a regular check on what is next. This is where the project route earns its keep.
 
 *H. Home and everyday life.* Meal plans and shopping lists, household jobs and repairs, family dates and presents, learning a language or a skill. Birthday reminders from my people list, a few weeks ahead, with an idea for each. Remember the likes, sizes and allergies I choose to share.
+
+*I. Study, caring or a small business.* Deadlines and a revision plan; appointments, school dates and who is doing what; or quotes to send, invoices to chase and stock to order. Health details only if I say so.
 
 **Always-on assistants.** Some tools offer one that watches my email and calendar and acts without being asked each time (dots in ChatGPT, Claude Duet, tasks in Gemini). Check whether my plan and country have it.
 
@@ -193,11 +202,12 @@ Tell me in a few lines which route I am on, what is connected, what is saved and
 - After a week, ask me whether the scheduled jobs are worth reading. Change or stop the ones that are not.
 - Every three months, review with me what you have saved, remove what is out of date, and check which apps are still connected.
 
-**What each tool can do** (checked 16 December 2026; this changes often, so check what I see on screen)
+**What each tool can do** (checked 16 December 2026; this changes often and differs by country and plan, so check what I see on screen). These are notes, not recommendations. If my tool is not here, everything above still applies.
 
 - **Claude.** Instructions: Settings, Your Claude, Instructions. Memory is on by default, leaves out sensitive topics unless I turn them on, and can import from another AI (claude.com/import-memory). Claude Duet: paid plans, not yet in the UK, EU or Switzerland. Gmail, Google Calendar and Google Drive connect on every plan; it can only change Drive files it created. Personal Outlook.com and Hotmail accounts connect through Microsoft 365 on individual plans. No iCloud Mail connection found; on an iPhone the Claude app can use Apple Calendar and Reminders if I allow it, but cannot read Apple Mail or Contacts, and a scheduled job may not reach them, so test it. Scheduled tasks need a paid plan and run even when my computer is off, unless the task uses a folder on it. Set connection tools that send or change things to "Always ask".
-- **ChatGPT.** Instructions: Settings, Personalization, Custom instructions (about 1,500 characters free, 5,000 paid). Editing Google Docs needs a paid plan. Scheduled tasks: up to 3 on free plans, once a day at most, at a rough time of day; 5 on Plus, at set times. A task created inside a project cannot read that project's files, so create it in a normal chat. A task can pause itself if unused. Dots: Plus and above, age 18 or over, including the UK and EU; a dot's memory stays on even if I turn off ChatGPT's memory. iCloud Mail and iCloud Calendar connect on every plan (web, computer and iPhone apps), under Settings, Plugins, each added separately with an Apple app-specific password. Mail needs an @icloud.com, @me.com or @mac.com address; Calendar uses my main Apple Account address, which may be different. Both can look up Apple contacts but not change them. Outlook is offered too; check that it takes a personal account. With my approval each time, a dot can sign in to websites from 1Password or a password manager without seeing the password. ChatGPT Wallet lets a dot pay without seeing the card: United States only, Plus and Pro.
+- **ChatGPT.** Instructions: Settings, Personalization, Custom instructions (about 1,500 characters free, 5,000 paid). Editing Google Docs needs a paid plan. Scheduled tasks: up to 3 on free plans, once a day at most, at a rough time of day; 5 on Plus, at set times. A task created inside a project cannot read that project's files, so create it in a normal chat. A task can pause itself if unused. Dots: Plus and above, age 18 or over, including the UK and EU; a dot's memory stays on even if I turn off ChatGPT's memory. iCloud Mail and iCloud Calendar connect on every plan (web, computer and iPhone apps), under Settings, Plugins, each added separately with an Apple app-specific password. Mail needs an @icloud.com, @me.com or @mac.com address; Calendar uses my main Apple Account address, which may be different. Both can look up Apple contacts but not change them. Outlook is offered too; check that it takes a personal account. On personal plans, what it reads from connected apps can be used for training unless I turn off "Improve the model for everyone". With my approval each time, a dot can sign in to websites from 1Password or a password manager without seeing the password. ChatGPT Wallet lets a dot pay without seeing the card: United States only, Plus and Pro.
 - **Gemini.** Instructions: Settings, Personal context (or Instructions for Gemini). Connects to Gmail, Google Calendar, Google Contacts and Drive through its connected apps settings. No iCloud or Outlook connection found in its list. Memory import is not available in the UK, EU or Switzerland. Schedules in a chat: up to 10, still reaching all personal accounts, and they need History switched on. Always-on tasks are not available in the UK, EU or Switzerland, and the ready-made Daily Brief is listed as US only. Editing an existing Google Doc from a chat is not confirmed, so test it.
-- **Microsoft Copilot, Perplexity, Mistral Le Chat, Grok, Meta AI, DeepSeek and others.** Look up, or ask me to read out, what the settings offer for instructions, connections and schedules. Where one is missing, use the fallbacks above.
+- **Microsoft Copilot (personal).** Connects to Outlook.com (email, calendar and contacts), Gmail, Google Calendar, Google Contacts, Google Drive and OneDrive, under Profile, Connectors, on copilot.com and the phone app. For Outlook.com I must sign in to Copilot with that same Microsoft account. Microsoft's page names its paid home plans, so check whether mine is included. No iCloud or Yahoo connection listed. Memory: Settings, Personalization. Scheduled jobs exist, but are being moved from Copilot Tasks to Copilot Cowork, so check what I have.
+- **Perplexity, Mistral Le Chat, Grok, Meta AI, DeepSeek and others.** Look up, or ask me to read out, what the settings offer for instructions, connections and schedules. Where one is missing, use the fallbacks above.
 - **Tools that work in a folder on my computer, for the project route** (Claude Code, Codex, Gemini CLI, Cursor). My rules go in a plain text file: Claude Code `~/.claude/CLAUDE.md`, Codex `~/.codex/AGENTS.md`, Gemini CLI `~/.gemini/GEMINI.md` (`~` means my home folder), Cursor in its User Rules. Keep the context file separate and have the rules point to it. Save each job from step 5 as its own file (in Claude Code, a "skill") so it loads only when needed.
 ```
