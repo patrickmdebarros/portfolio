@@ -1,5 +1,13 @@
 # Design notes, evidence and sources
 
+**What v5 changed (16 Dec 2026)**
+- Rebuilt as a quick setup plus a menu. Ten short questions, most answered with one letter, then the assistant saves the answers and does one useful thing. Nothing has to be connected first.
+- Everything else is optional and can be done in any order: connecting email and calendar, getting to know the person, a job that runs by itself, people and birthdays, passwords and privacy, bringing over another AI's memory, travel, and one big project.
+- Why: versions 4 to 4.4 asked people to connect accounts and wait for reading before anything was saved, which is a lot to ask before they have seen a benefit. The everyday and project routes are gone; files now appear only in the big project option.
+- About 2,950 words, down from about 5,130, so there is less for a weaker app to skip.
+- Trade-off: after the quick setup the assistant knows preferences, not the person's life. That comes from options A and B, which some people will never choose.
+- The ten questions, their suggested answers and the time estimates are judgement, not evidence. Version 5 has not been test-run in any app.
+
 **What v4.4 changed (16 Dec 2026)**
 - Made to suit anyone, not mainly Apple users. The iCloud walk-through is now one general method covering every provider: a sign-in window, an app password, or no connection.
 - A full path for people whose email cannot connect, or who live by WhatsApp and text: a ten-minute interview and jobs that run on saved facts (birthdays, meal plans, study plans).
