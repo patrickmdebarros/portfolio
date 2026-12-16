@@ -1,24 +1,26 @@
 # Universal setup prompt
 
-A single prompt that anyone can paste into ChatGPT, Gemini, Claude, Copilot or another AI assistant. It interviews them, then writes their personal standing instructions: the notes the assistant reads before every conversation.
+A single prompt that anyone can paste into ChatGPT, Gemini, Claude, Copilot or another AI assistant. It turns the assistant into a personal one: it learns about the person, saves what it learns, and sets up useful jobs on a schedule.
 
-**Who it is for.** People who are not technical. The core is ten questions, mostly yes or no or multiple choice, and takes about ten minutes. Memory, connected apps, actions and agent tools are optional extras, offered only if the person asks for them and only if their tool supports them.
+**Easiest way to use it:** [open the website](https://claude.ai/artifact/LAHesHsb9VeH57579RGUkJ) and press the copy button.
 
-**What it covers that people tend not to think of**
-- Answer length, a summary at the end of long answers, and formatting for reading on a phone.
-- Honesty set up as tasks ("give the strongest objection before agreeing"), because a plain "don't flatter me" works less well.
-- Research standards: original sources over marketing and affiliate content, a warning that AI citations are often wrong, dates on anything that changes.
-- Privacy basics: what never to type into a chat, and where the setting that stops chats being used for training lives.
-- For those who connect email or files: the least access that does the job, and the hidden-instructions risk explained in plain words.
+**Who it is for.** People who are not technical. It runs in five steps, and the person can stop after any of them.
+
+1. **Quick start.** Six questions, about five minutes. Answer style comes as one default list to accept or change, and anything another AI already knows can be brought over.
+2. **Connect** email and calendar, with the least access offered. There is a fallback for anyone who would rather not.
+3. **Learn.** The assistant reads a limited amount, shows what it found (people, projects, habits, open loops, things that do not add up), then asks about the gaps.
+4. **Save.** A short rules file and a separate context file, kept where the assistant can update them itself.
+5. **Put it to work.** It suggests jobs from what the person does often: a morning summary, a travel helper, email drafts, a weekly review, home jobs and others. Each is offered as now, later or no, tested on real information, and only then scheduled.
+
+**Safety.** Setup only reads. Scheduled jobs only read and report. The assistant may draft, but the person does all sending, booking and paying. The risk of instructions hidden in emails is explained in plain words.
 
 **How it was built**
-- Each platform's settings locations and limits were checked against that platform's own help pages (December 2026).
-- The writing rules come from published evidence on what makes instructions work: fewer instructions are followed better, emphasis words backfire on current models, and reasons help.
-- An outside audit was run against the prompt, and twelve of its points were applied.
-- Now being tested with non-technical users; it has not yet been run end to end on every platform.
+- Connection and schedule limits for Claude, ChatGPT and Gemini were checked against their own help pages (December 2026).
+- It is modelled on a personal setup in daily use, and revised after a first real test.
+- Version 4.1 has not yet been run end to end on any platform.
 
 **Files**
 - [prompt.md](prompt.md): the prompt, ready to copy.
-- [design-notes.md](design-notes.md): design choices, confidence by platform, sources and known gaps.
+- [design-notes.md](design-notes.md): design choices, confidence, sources and known gaps.
 
-**Known limits.** Settings menus change often; the prompt tells the assistant to say when it is not sure and to ask the person what they see. Several platforms' instruction locations are rated medium confidence or below in the design notes.
+**Known limits.** What works depends on the app and plan: scheduled tasks need a paid plan on Claude and are limited on free ChatGPT. Menus change often, so the prompt tells the assistant to ask the person what they see.

@@ -4,4 +4,4 @@ Things I have built with AI tools, each with the reasoning behind it, the eviden
 
 | Project | What it is | Status |
 |---|---|---|
-| [Universal setup prompt](universal-setup-prompt/) | A prompt that sets up anyone's personal AI instructions on any major assistant, written for non-technical users | Version 3.4, December 2026 |
+| [Universal setup prompt](universal-setup-prompt/) | A prompt that turns any major AI assistant into a personal assistant: it learns from your email and calendar, saves what it learns, and sets up jobs such as a morning summary. Written for non-technical users | [Open the website](https://claude.ai/artifact/LAHesHsb9VeH57579RGUkJ). Version 4.1, December 2026 |
