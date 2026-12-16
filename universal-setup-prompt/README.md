@@ -6,10 +6,12 @@ A single prompt that anyone can paste into ChatGPT, Gemini, Claude, Copilot or a
 
 **Who it is for.** People who are not technical. It runs in five steps, and the person can stop after any of them.
 
+**It fits the person.** The first question decides the route. For everyday life and getting organised, there are no files to look after: it uses the app's own memory and, where available, an always-on assistant such as dots in ChatGPT. For demanding work that builds up over weeks, it sets up files, project spaces and scheduled jobs.
+
 1. **Quick start.** Six questions, about five minutes. Answer style comes as one default list to accept or change, and anything another AI already knows can be brought over.
 2. **Connect** email and calendar, with the least access offered. There is a fallback for anyone who would rather not.
 3. **Learn.** The assistant reads a limited amount, shows what it found (people, projects, habits, open loops, things that do not add up), then asks about the gaps.
-4. **Save.** A short rules file and a separate context file, kept where the assistant can update them itself.
+4. **Save.** Everyday route: the app's own instructions box and memory. Project route: a short rules file and a separate context file, kept where the assistant can update them itself.
 5. **Put it to work.** It suggests jobs from what the person does often: a morning summary, a travel helper, email drafts, a weekly review, home jobs and others. Each is offered as now, later or no, tested on real information, and only then scheduled.
 
 **Safety.** Setup only reads. Scheduled jobs only read and report. The assistant may draft, but the person does all sending, booking and paying. The risk of instructions hidden in emails is explained in plain words.
@@ -17,7 +19,7 @@ A single prompt that anyone can paste into ChatGPT, Gemini, Claude, Copilot or a
 **How it was built**
 - Connection and schedule limits for Claude, ChatGPT and Gemini were checked against their own help pages (December 2026).
 - It is modelled on a personal setup in daily use, and revised after a first real test.
-- Version 4.1 has not yet been run end to end on any platform.
+- Version 4.2 has not yet been run end to end on any platform.
 
 **Files**
 - [prompt.md](prompt.md): the prompt, ready to copy.
