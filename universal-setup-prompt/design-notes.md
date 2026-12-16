@@ -1,5 +1,15 @@
 # Design notes, evidence and sources
 
+**What v4.3 changed (16 Dec 2026)**
+- A second real attempt, in ChatGPT, steered the person to Notion and Gmail. Earlier versions of this prompt named Google Docs and Notion as the place to keep notes, which is one likely cause. The prompt now works only with apps the person already uses, ignores others the tool suggests, and does not ask anyone to open an account unless nothing else works.
+- Apple users: the first questions ask what the email address ends in, because an iPhone does not mean iCloud mail. It walks through the app-specific password ([Apple](https://support.apple.com/en-us/102654)), one press at a time.
+- What connects, checked 16 Dec 2026: ChatGPT connects iCloud Mail and Calendar on every plan, with read-only contact lookup and no separate Contacts connection ([OpenAI](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt)). Claude connects personal Outlook.com accounts ([Anthropic](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365)); no iCloud Mail connection was found, and its iPhone app cannot read Mail or Contacts ([Anthropic](https://support.claude.com/en/articles/11869619-using-claude-with-ios-apps)). Gemini lists Google services, including Contacts, and nothing seen for iCloud or Outlook ([Google](https://support.google.com/gemini/table/17434654)).
+- One paste only. On the everyday route the assistant saves everything to its own memory, and "continue my setup" picks it up again. The instructions box is now the fallback.
+- A people list: the ten to twenty people who matter, instead of uploading an address book full of other people's details.
+- What stays private: a three-row table (you know it, you can look it up, you never see it). Passwords go in a password manager and cards in the phone's wallet; the assistant helps set them up and never sees them. Letting an assistant sign in or pay is off until the rest has worked for a few weeks ([ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) for Wallet and password managers).
+- A clear finish line: one useful job runs without being asked, and a new chat already knows the person.
+- Not confirmed: whether ChatGPT's Outlook connection takes personal accounts, and whether iCloud connections work on Android. Version 4.3 has not been test-run. The order of steps, the size of the people list and the "few weeks" are judgement, not evidence.
+
 **What v4.2 changed (16 Dec 2026)**
 - The setup now fits the person. The first question asks whether the assistant is mostly for everyday life and getting organised, for demanding work that builds up over weeks, or both. Earlier versions sent everyone to files, which most people do not need.
 - Everyday route: no files. It uses the app's own memory and instructions box, plus an always-on assistant (such as dots in ChatGPT) where the plan and country have one, or one or two scheduled jobs where they do not.
