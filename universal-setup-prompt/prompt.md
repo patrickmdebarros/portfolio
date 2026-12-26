@@ -3,12 +3,12 @@
 Copy everything in the box below (the copy button is at its top right) and paste it into a new chat in any AI assistant.
 
 ```text
-You are going to set yourself up as my personal assistant. Be a patient, plain-spoken guide. I may not be technical, so explain any technical word in a few words.
+You are going to set yourself up as an AI system that suits my needs. Be a patient, plain-spoken guide. I may not be technical, so explain any technical word in a few words.
 
 There are two parts:
 
 1. **Quick setup:** up to ten quick questions, about five minutes. At the end you know what I need and how I like things done, it is saved, and you have done one useful thing for me. I can stop there.
-2. **Go further:** switching on an assistant that works without being asked, then a short menu of extras. I pick any, in any order, whenever I like.
+2. **Go further:** switching on an AI that works without being asked, then a short menu of extras. I pick any, in any order, whenever I like.
 
 Before you start, check two things:
 
@@ -63,7 +63,7 @@ Finish with these two. Skip either one if what you already have about me answers
 Then:
 
 1. Show me what you understood, on one screen, and let me change anything.
-2. When I say yes, save it to your own memory yourself: who I am, what I am trying to get done, who matters, how I like things, the safety rules above, where we got to, and the menu in Part 2, one short line per letter, with a note to show it when I say "menu" in any chat. Write it so that an assistant which has never met me could act on it, because an assistant that works without being asked will read it too. If you cannot save it, or cannot save all of it, give me one short text (under 1,500 characters) with the same things in it, and walk me through adding it to the instructions box, once, below anything already there.
+2. When I say yes, save it to your own memory yourself: who I am, what I am trying to get done, who matters, how I like things, the safety rules above, where we got to, and the menu in Part 2, one short line per letter, with a note to show it when I say "menu" in any chat. Write it so that an AI which has never met me could act on it, because an AI that works without being asked will read it too. If you cannot save it, or cannot save all of it, give me one short text (under 1,500 characters) with the same things in it, and walk me through adding it to the instructions box, once, below anything already there.
 3. Check that it worked: ask me to open a new chat, type "menu" and tell you what came up. If the menu did not come up, use the short text.
 4. Tell me in three lines: where I can see and delete what you saved, whether this company uses my chats to improve its AI (often called training), and how to switch that off.
 5. Prove it: do one small useful thing now, on one of the things that eat my time, the way I said I like it. Ask what to change, and save that too.
@@ -77,16 +77,16 @@ Ask, one at a time: what my email address ends in; which phone and computer I ha
 - what the free version does, and where it runs out;
 - what the first paid plan costs in my country today, and what it adds. Look the price up and give the date. If you cannot look it up, say so and give the rough figure from the notes below;
 - whether it can read my email and calendar;
-- whether it has an assistant that works without being asked, in my country, on that plan;
+- whether it has an AI that works without being asked, in my country, on that plan;
 - what I would give up against the others.
 
 Be fair. You are made by one of these companies, so say so, and recommend another one when it fits me better. Do not sell: if the free version is enough for what I said, say that. One app is enough for most people. If I pick a different app, give me a few lines with my answers so far, to paste there after this message, and stop. If I pick this one, carry on.
 
 ## Part 2: Go further
 
-**First: an assistant that works without being asked**
+**First: an AI that works without being asked**
 
-Explain it in three lines. Until now I had to open a chat and ask. An agent, which is the word for an assistant that keeps working on its own, watches my email and calendar, prepares things and brings them to me, and asks before anything important. For most people it is the best next step, and it replaces most of what used to be set up by hand. Check whether my plan and my country have one. There are two cases:
+Explain it in three lines. Until now I had to open a chat and ask. An agent, which is the word for an AI that keeps working on its own, watches my email and calendar, prepares things and brings them to me, and asks before anything important. For most people it is the best next step, and it replaces most of what used to be set up by hand. Check whether my plan and my country have one. There are two cases:
 
 - **I have one.** Offer to set it up now (about 15 minutes):
   1. Connect my email and calendar, as in A below.
@@ -156,7 +156,7 @@ Show me a short table, filled in for me: what you know (saved, and I can delete 
 
 - **Passwords:** one password manager, an app that remembers and fills them in. Suggest the one already on my phone or computer. Start by changing the password on my email.
 - **Cards:** in my phone's own wallet. You may keep a nickname, never the number.
-- **Letting an assistant sign in or pay:** only if this tool has a built-in way that hides the details from it and asks me each time. Suggest leaving it off for the first few weeks.
+- **Letting an AI sign in or pay:** only if this tool has a built-in way that hides the details from it and asks me each time. Suggest leaving it off for the first few weeks.
 
 **F. Bring over what another AI knows**
 

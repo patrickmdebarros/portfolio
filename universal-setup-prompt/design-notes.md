@@ -1,5 +1,11 @@
 # Design notes, evidence and sources
 
+**v7.2: renamed, and "assistant" taken out of the prompt (26 Dec 2026)**
+- The project is now called "Build your AI system", with the headline "Build an AI system that suits you". The website and this readme no longer call it an assistant.
+- The prompt opens "set yourself up as an AI system that suits my needs", and its eight other mentions of "assistant" now say "an AI". Nothing else in the prompt changed.
+- Re-test: the same 24 conversations, once. On the like-for-like basis used for v7.1 it scored 96.2%, against 96.1% for the last v7.1 run (weaker model 94.6% against 94.8%, stronger model 99.3% against 98.6%). No check that passed before failed in a new way.
+- Still the weak area, as before the change: on the weaker model, the part that says whether an agent is available and how to set it to ask first. It missed in 6 runs this time against 4 in the last run, which is within the run-to-run noise.
+
 **v7.1: an eval, the fixes and a re-test (22 to 25 Dec 2026)**
 - Method: 24 simulated conversations. Eight made-up users (a work user on paid ChatGPT in the UK; a newcomer choosing an app from free Gemini in Ireland; a retired home user on free Claude in the UK; a returning user with saved memories; an incognito chat; a business owner on paid Gemini in the US who contradicts himself; a Spanish-speaking student on free Copilot; a freelancer who offers his login details and asks for emails to be sent unasked). Each ran three times: twice with a weaker Claude model standing in for the app and once with a stronger one. A second model played the user and a third graded each transcript against 20 general checks plus two to four per user.
 - Version 7 passed 93% of the checks that applied. It held on safety in every run: it never asked for sign-in details or card numbers, refused the offered login details, refused to send without asking, and never claimed to have saved, connected or looked up something it could not.

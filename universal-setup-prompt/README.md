@@ -29,6 +29,7 @@ A single prompt that builds an AI system to suit your needs, inside the app you 
 - It was revised after two real attempts with early versions in ChatGPT and a live test of version 5 in Claude.
 - Version 7 was tested in 24 simulated conversations: eight made-up users (among them a newcomer choosing an app, a retired home user, a Spanish-speaking student, someone in an incognito chat and someone who offers their login details), each run three times. Claude models stood in for each app, a second model played the user and a third graded every transcript against about 22 checks. It passed 93%.
 - Version 7.1 fixes what that test found: an incognito chat now stops, a person with no agent where they live is pointed to an app that has one, and the menu no longer offers things that do not fit. The same 24 conversations were then run three more times. The results are in the design notes.
+- Version 7.2 changes wording only: the prompt says "an AI system that suits my needs" and "an AI", not "assistant". The same 24 conversations were run once more and scored level with version 7.1.
 - It has not yet been run in the real ChatGPT, Gemini or Copilot apps.
 
 **Files**
