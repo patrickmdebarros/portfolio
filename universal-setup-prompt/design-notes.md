@@ -3,6 +3,7 @@
 **v7.2: renamed, and "assistant" taken out of the prompt (26 Dec 2026)**
 - The project is now called "Build your AI system", with the headline "Build an AI system that suits you". The website and this readme no longer call it an assistant.
 - The prompt opens "set yourself up as an AI system that suits my needs", and its eight other mentions of "assistant" now say "an AI". Nothing else in the prompt changed.
+- The website now says, under its introduction, that your AI walks you through every step and that further information is below, so a newcomer knows there is nothing to read first.
 - Re-test: the same 24 conversations, once. On the like-for-like basis used for v7.1 it scored 96.2%, against 96.1% for the last v7.1 run (weaker model 94.6% against 94.8%, stronger model 99.3% against 98.6%). No check that passed before failed in a new way.
 - Still the weak area, as before the change: on the weaker model, the part that says whether an agent is available and how to set it to ask first. It missed in 6 runs this time against 4 in the last run, which is within the run-to-run noise.
 

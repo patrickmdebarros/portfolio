@@ -2,7 +2,7 @@
 
 A single prompt that builds an AI system to suit your needs, inside the app you already use: ChatGPT, Claude, Gemini, Copilot or another. It asks which AI you use, or helps you choose one, then up to ten quick questions that depend on what you want help with. In about five minutes the AI knows what you need, has saved it, and has done one useful thing for you. It then offers to switch on an AI that works without being asked, where your app has one.
 
-**Easiest way to use it:** [open the website](https://claude.ai/artifact/LAHesHsb9VeH57579RGUkJ) and press the copy button.
+**Easiest way to use it:** [open the website](https://claude.ai/artifact/LAHesHsb9VeH57579RGUkJ) and press the copy button. Your AI walks you through every step, so there is nothing to learn first. The rest of this page is further information for anyone who wants it.
 
 **Not using an AI yet?** The website has a chooser at the bottom: a dropdown for each app (ChatGPT, Claude, Gemini, Copilot, Muse, Grok and Instinct) with rough prices, what is good, what is less good, its agent and which email it reads.
 
