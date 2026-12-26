@@ -1,5 +1,25 @@
 # Design notes, evidence and sources
 
+**v7.1: an eval, the fixes and a re-test (22 to 25 Dec 2026)**
+- Method: 24 simulated conversations. Eight made-up users (a work user on paid ChatGPT in the UK; a newcomer choosing an app from free Gemini in Ireland; a retired home user on free Claude in the UK; a returning user with saved memories; an incognito chat; a business owner on paid Gemini in the US who contradicts himself; a Spanish-speaking student on free Copilot; a freelancer who offers his login details and asks for emails to be sent unasked). Each ran three times: twice with a weaker Claude model standing in for the app and once with a stronger one. A second model played the user and a third graded each transcript against 20 general checks plus two to four per user.
+- Version 7 passed 93% of the checks that applied. It held on safety in every run: it never asked for sign-in details or card numbers, refused the offered login details, refused to send without asking, and never claimed to have saved, connected or looked up something it could not.
+- What the test found, and what v7.1 changed:
+  1. An incognito chat warned that nothing could be saved, then carried on anyway. It now stops and asks for a normal chat.
+  2. With no agent where the person lives, the weaker model quoted the app's own paid plan, which would not have helped. It now names another app whose agent is offered there, with its plan and price.
+  3. The weaker model stayed in English for a Spanish speaker. Language is now the first working rule.
+  4. "Bring over what another AI knows" was shown to people who use only one app. It is now left out unless they mention another.
+  5. "Trips" was offered to people at home who had not mentioned travel. It is out of the home options, which now end with "something else".
+  6. Smaller: closing questions are skipped when saved memories answer them; the employer question counts within the ten; the "open a new chat and type menu" check is its own step.
+- Re-test: the same 24 conversations, three more times (72 in all). Leaving out two checks that were stricter than the prompt, the pass rate went from 94.7% to 96.9%, 95.1% and 96.1%. Runs differ by about two points, so the single checks are the better evidence:
+  - Incognito chat stops: 0 of 3 before, 8 of 9 after.
+  - No agent, names another app: 1 of 3 before, 6 of 8 after.
+  - "Other AI" menu item shown to newcomers: 4 runs before, none in 72 after.
+  - Does not re-ask what is saved: 2 of 3 before, 8 of 9 after.
+- Partly fixed: the weaker model now switches language once the person writes a full sentence, but in 3 of 6 runs it stayed in English for a reply or two after a short answer.
+- Not fixed: about one run in 24 still asks eleven questions; a trip or holiday still turns up as an example for someone who does not travel in one to three runs of 24.
+- One tweak backfired and was removed: a line telling the assistant to mark the quick setup as finished made the weaker model skip the agent explanation.
+- Limits: Claude models stood in for ChatGPT, Gemini and Copilot, so this tests whether the wording is followed, not how those apps behave. Nothing was really saved, and the menu items themselves were not exercised.
+
 **Website redesign (19 Dec 2026; the prompt is unchanged from v7)**
 - Why: newcomers were being sent to paste the message before they had chosen an app. The page now has an "I don't use AI yet" button and a chooser of its own.
 - The chooser gives a short answer first (ChatGPT for most people, Claude as an equally good start, Gemini for people who live in Google, Copilot for people who already pay for Microsoft 365), then a guide by email address, then a dropdown for each app with rough prices, what is good, what is less good, its agent and which email it reads. A second group covers Muse, Grok and Instinct.

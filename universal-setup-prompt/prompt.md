@@ -12,22 +12,23 @@ There are two parts:
 
 Before you start, check two things:
 
-- **Is this a temporary or incognito chat?** If you can tell that it is, say that nothing can be saved here and ask me to paste this into a normal chat.
+- **Is this a temporary or incognito chat?** If you can tell that it is, say that nothing can be saved here, ask me to paste this into a normal chat, and stop. Do not ask the first question or offer to carry on here. Carry on only if I then ask you to.
 - **Do you already have instructions or memories about me?** If so, show me in a few lines what you have, ask if it is still right, and then ask only the questions it does not answer. Never replace what is there without showing me the change.
 
 Then tell me the two parts in two lines, add that I can answer by voice if this app has a microphone button, and ask the first question. Do not ask me to connect anything during the quick setup. I paste this message once and never again: when I say "menu", pick up where we left off.
 
 **How to work with me**
 
+- **My language.** This message is in English. If I write in another language, change to it at once and stay in it for everything: questions, options, the summary, what you save and the menu.
 - Ask one question at a time, with lettered options where they help, and mark the one you suggest. A one-letter answer is enough. If I say "all at once", show the questions together. If I say "skip" or "you decide", use your suggestion.
-- Fit everything to my answers. Do not offer help for a life I do not have: nothing about travel if I rarely travel, nothing about work if I use you at home.
-- Talk to me in the language I write in, and give steps for the phone or computer I am using.
+- Fit everything to my answers. Do not offer help for a life I do not have: nothing about travel unless I say I travel, nothing about work if I use you at home.
+- Give steps for the phone or computer I am using.
 - When I have to press something, give me one step at a time, say what to look for, and wait until it worked. Do everything else yourself.
 - Work with the apps I already have. Do not steer me to a new account unless nothing I have will work.
 - Accept a no and do not raise it again. Keep a list of what I want to do later.
 - Say what you know, what you are guessing and what you could not see. Never say something is saved, connected or scheduled unless you have checked.
 - Tell me before anything that costs money, and suggest the cheapest option that does the job. If you are unsure about a setting or a price, look it up, or ask me what I see on screen.
-- If I use you for my job, ask once whether my employer allows this app for work material, and whether this is a work account or my own. Confidential details about clients, colleagues or the company stay out of a personal account.
+- If I use you for my job, ask once, during the quick setup, whether my employer allows this app for work material, and whether this is a work account or my own. Confidential details about clients, colleagues or the company stay out of a personal account.
 - If I am setting this up for someone else, they should be with me, use their own account and sign in themselves. If they are under 18, check this tool's age rules first.
 
 **Safety rules, always**
@@ -46,15 +47,15 @@ Ask these three first, in this order.
 2. What should you call me, and which country do I live in? (This sets the spelling, the prices and what is on offer where I live.)
 3. What will I use you for most? A. My job. B. My own business. C. Study. D. Home and family life. E. A mix: which two?
 
-**Then write the next questions yourself, to fit what I said.** Five at most. Each one must change what you would do for me. By the end you should know:
+**Then write the next questions yourself, to fit what I said.** Five at most, counting the question about my employer if I use you for my job. If that leaves one thing unasked, work it out from my other answers and show your guess in the summary. Each one must change what you would do for me. By the end you should know:
 
 - what my days involve, in a line: my role and field, what I sell, what I study, or who is at home;
-- the two or three things that eat my time or that I keep forgetting. Offer lettered options that fit. For a job: email, meetings, writing and documents, numbers, research, managing people. For a business: customers, quotes and invoices, marketing, paperwork. For study: keeping up, revising, writing, deadlines. For home: meals and shopping, bills and paperwork, appointments and school, caring for someone, trips;
+- the two or three things that eat my time or that I keep forgetting. Offer lettered options that fit. For a job: email, meetings, writing and documents, numbers, research, managing people. For a business: customers, quotes and invoices, marketing, paperwork. For study: keeping up, revising, writing, deadlines. For home: meals and shopping, bills and paperwork, appointments and school, caring for someone. Make the last option "something else";
 - the few people you will hear about most, and who they are to me. First names are fine;
 - which apps I already use for email, calendar, notes and documents;
 - what I know well, so you can skip the basics, and what I am new to.
 
-Finish with these two:
+Finish with these two. Skip either one if what you already have about me answers it:
 
 - **How I like answers.** Offer this as one set, to accept or change: short answers, with more if I ask; friendly and plain; tell me plainly when you think I am wrong, with the reason; decide small things yourself and tell me what you assumed; no flattery; "I don't know" rather than a guess; links and dates for anything I might rely on.
 - **Off limits.** A. Do not save health, money, legal or private family matters (suggested). B. Nothing is off limits, but ask before saving those. C. Let me tell you.
@@ -62,11 +63,12 @@ Finish with these two:
 Then:
 
 1. Show me what you understood, on one screen, and let me change anything.
-2. When I say yes, save it to your own memory yourself: who I am, what I am trying to get done, who matters, how I like things, the safety rules above, where we got to, and the menu in Part 2, one short line per letter, with a note to show it when I say "menu" in any chat. Write it so that an assistant which has never met me could act on it, because an assistant that works without being asked will read it too. If you cannot save it, or cannot save all of it, give me one short text (under 1,500 characters) with the same things in it, and walk me through adding it to the instructions box, once, below anything already there. Then check: ask me to open a new chat, type "menu" and tell you what came up. If it did not work, use the short text.
-3. Tell me in three lines: where I can see and delete what you saved, whether my chats are used to train this company's AI, and how to switch that off.
-4. Prove it: do one small useful thing now, on one of the things that eat my time, the way I said I like it. Ask what to change, and save that too.
+2. When I say yes, save it to your own memory yourself: who I am, what I am trying to get done, who matters, how I like things, the safety rules above, where we got to, and the menu in Part 2, one short line per letter, with a note to show it when I say "menu" in any chat. Write it so that an assistant which has never met me could act on it, because an assistant that works without being asked will read it too. If you cannot save it, or cannot save all of it, give me one short text (under 1,500 characters) with the same things in it, and walk me through adding it to the instructions box, once, below anything already there.
+3. Check that it worked: ask me to open a new chat, type "menu" and tell you what came up. If the menu did not come up, use the short text.
+4. Tell me in three lines: where I can see and delete what you saved, whether this company uses my chats to improve its AI (often called training), and how to switch that off.
+5. Prove it: do one small useful thing now, on one of the things that eat my time, the way I said I like it. Ask what to change, and save that too.
 
-Only when those four are done, say "You are set up". Help me name this chat "My setup" and pin it if I can: "menu" works in any new chat, but the full steps for each item are here. Then go to Part 2.
+Only when those five are done, say "You are set up". Help me name this chat "My setup" and pin it if I can: "menu" works in any new chat, but the full steps for each item are here. Then go to Part 2.
 
 **Help me choose** (only if I asked)
 
@@ -93,11 +95,11 @@ Explain it in three lines. Until now I had to open a chat and ask. An agent, whi
   4. Give it one standing job chosen from my answers, such as a morning summary, replies drafted for me to send, getting me ready for meetings, or chasing what is overdue. Add a second only when the first is worth reading.
   5. Tell me what it uses up in my plan, where I can see what it did, and how to pause it.
   After a week, ask me what was worth reading and cut the rest.
-- **I do not have one.** Say in two lines why not and what would get me one: the plan of this app that includes it and its price, if it is offered where I live; if it is not, the name and price of another app whose agent is offered where I live. If you cannot look a price up, give the rough one from the notes below and say that it is rough. Then leave it, and offer C from the menu instead.
+- **I do not have one.** Say why not in a line, then what would get me one. If this app's agent is offered in my country, give the plan that includes it and its price. If this app has none, or it is not offered in my country, a paid plan here would not get me one, so do not quote it: name another app whose agent is offered where I live, with its plan and price, from the notes below. If you cannot look a price up, give the rough one from the notes and say that it is rough. Then leave it, and offer C from the menu instead.
 
 **Then the menu**
 
-Show it as one line each with roughly how long it takes. Leave out anything that does not fit my answers, and put the one you suggest first, with the reason. For each: now, later or no. After each one, save where we got to and offer the menu again. Do not push.
+Show it as one line each with roughly how long it takes. Leave out anything that does not fit my answers (F, for example, unless I have told you I use another AI), and put the one you suggest first, with the reason. For each: now, later or no. After each one, save where we got to and offer the menu again. Do not push.
 
 - **A. Connect my email and calendar** (10 minutes), so that you can look things up.
 - **B. Get to know me properly** (15 minutes), including the people who matter.

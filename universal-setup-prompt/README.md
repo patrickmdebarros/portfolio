@@ -27,14 +27,17 @@ A single prompt that anyone can paste into ChatGPT, Claude, Gemini, Copilot or a
 **How it was built**
 - Plans, prices, agents, connections and limits were checked against each company's own help and pricing pages where they could be read (17 to 19 December 2026). The sources are in the design notes.
 - It was revised after two real attempts with early versions in ChatGPT and a live test of version 5 in Claude.
-- Version 7 was tested in simulated chats, with Claude standing in for each app: a work user on a paid ChatGPT plan, a newcomer choosing an app from free Gemini, and a retired home user on free Claude. It has not yet been run in the real ChatGPT, Gemini or Copilot apps.
+- Version 7 was tested in 24 simulated conversations: eight made-up users (among them a newcomer choosing an app, a retired home user, a Spanish-speaking student, someone in an incognito chat and someone who offers their login details), each run three times. Claude models stood in for each app, a second model played the user and a third graded every transcript against about 22 checks. It passed 93%.
+- Version 7.1 fixes what that test found: an incognito chat now stops, a person with no agent where they live is pointed to an app that has one, and the menu no longer offers things that do not fit. The same 24 conversations were then run three more times. The results are in the design notes.
+- It has not yet been run in the real ChatGPT, Gemini or Copilot apps.
 
 **Files**
 - [prompt.md](prompt.md): the prompt, ready to copy.
 - [design-notes.md](design-notes.md): design choices, confidence, sources and known gaps.
 
 **Known limits**
-- The prompt is about 4,300 words, because it carries notes on four apps.
+- The prompt is about 4,400 words, because it carries notes on four apps.
+- On weaker models it sometimes asks eleven questions, not ten, and can stay in English for a reply or two before switching to the person's language.
 - Agents need a paid plan of about $20 a month. In December 2026, of the four main apps, only ChatGPT's was offered in the UK and EU.
 - An assistant asked which AI to choose may favour its own maker. The prompt has it say who made it and recommend another app when that fits better.
 - Prices are rough United States prices. The dollar figures for ChatGPT and Google come from press coverage, so the prompt has the assistant look up the current price.
